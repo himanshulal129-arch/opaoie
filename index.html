@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CS Gas & Electric | Gas Safe & NICEIC Registered Engineers</title>
+  <meta name="description" content="CS Gas & Electric — Your trusted local experts for boiler services, electrical work, and safety certificates. Gas Safe & NICEIC registered. 24/7 emergency call-outs." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <style>
+    /* Fine-tune selection and focus states */
+    ::selection { background: rgba(245, 158, 11, 0.35); }
+    .nav-active { background-color: #0f172a; color: #fff; }
+    /*-- Google Review Scroller --*/
+    .scroller-container {
+      -webkit-mask-image: linear-gradient(to right, transparent, white 20%, white 80%, transparent);
+      mask-image: linear-gradient(to right, transparent, white 20%, white 80%, transparent);
+    }
+    .scroller-track {
+      animation: scroll 60s linear infinite;
+    }
+    .scroller-container:hover .scroller-track {
+      animation-play-state: paused;
+    }
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+  </style>
+  
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 selection:bg-amber-200/60">
+  <div class="w-full bg-gradient-to-r from-amber-500 to-amber-600 text-white text-sm">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 flex flex-col gap-1 md:flex-row md:items-center md:justify-between">
+      <p class="font-semibold tracking-wide">CS Gas & Electric</p>
+      <div class="flex flex-wrap items-center gap-3">
+        <span class="inline-flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Gas Safe Registered</span>
+        <span class="inline-flex items-center gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> NICEIC Approved</span>
+        <a href="tel:07884012152" class="underline-offset-2 hover:underline inline-flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.09 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.88.3 1.73.57 2.54a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.54-1.03a2 2 0 0 1 2.11-.45c.81.27 1.66.45 2.54.57A2 2 0 0 1 22 16.92z"/></svg>
+          24/7 Enquiries: 07884012152
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 backdrop-blur bg-white/80 border-b border-slate-200/70">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10" aria-hidden>
+          <svg viewBox="0 0 64 64" class="w-full h-full">
+            <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+            <rect width="64" height="64" rx="14" fill="url(#lg)"></rect>
+            <path d="M18 46c3 5 10 8 18 8 10 0 18-6 18-13 0-7-6-11-14-12-6-1-10-3-10-6 0-3 3-6 10-6 4 0 8 1 11 3" stroke="#f59e0b" stroke-width="4" fill="none" stroke-linecap="round"></path>
+            <text x="32" y="32" text-anchor="middle" font-family="Verdana, Arial" font-size="20" fill="#e5e7eb" font-weight="700">CS</text>
+            <text x="32" y="48" text-anchor="middle" font-family="Verdana, Arial" font-size="7" fill="#cbd5e1" font-weight="500" letter-spacing="0.5">GAS &amp; ELECTRIC</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <p class="font-extrabold tracking-tight text-slate-900">CS Gas & Electric</p>
+          <p class="text-xs text-slate-500">Heating • Wiring • Safety • Compliance</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex items-center gap-2" id="nav">
+        <a href="#home" class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-slate-100">Home</a>
+        <a href="#services" class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-slate-100">Services</a>
+        <a href="#projects" class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-slate-100">Projects</a>
+        <a href="#accreditations" class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-slate-100">Accreditations</a>
+        <a href="#contact" class="px-3 py-2 rounded-xl text-sm font-medium hover:bg-slate-100">Contact</a>
+        <a href="tel:07884012152" class="ml-2 inline-flex items-center gap-2 rounded-xl bg-slate-900 text-white px-4 py-2 text-sm font-semibold shadow-sm hover:shadow-lg">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.09 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.88.3 1.73.57 2.54a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.54-1.03a2 2 0 0 1 2.11-.45c.81.27 1.66.45 2.54.57A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+      </nav>
+
+      <button id="mobileToggle" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl hover:bg-slate-100" aria-label="Open menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200/70 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-4 flex flex-col gap-2">
+        <a href="#home" class="text-left px-3 py-3 rounded-xl hover:bg-slate-100 font-medium">Home</a>
+        <a href="#services" class="text-left px-3 py-3 rounded-xl hover:bg-slate-100 font-medium">Services</a>
+        <a href="#projects" class="text-left px-3 py-3 rounded-xl hover:bg-slate-100 font-medium">Projects</a>
+        <a href="#accreditations" class="text-left px-3 py-3 rounded-xl hover:bg-slate-100 font-medium">Accreditations</a>
+        <a href="#contact" class="text-left px-3 py-3 rounded-xl hover:bg-slate-100 font-medium">Contact</a>
+        <a href="tel:07884012152" class="mt-2 inline-flex items-center gap-2 rounded-xl bg-slate-900 text-white px-4 py-3 font-semibold justify-center">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.09 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.88.3 1.73.57 2.54a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.54-1.03a2 2 0 0 1 2.11-.45c.81.27 1.66.45 2.54.57A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a href="mailto:AVI@CSGASELECTRIC.CO.UK" class="inline-flex items-center gap-2 rounded-xl bg-white text-slate-900 border border-slate-300 px-4 py-3 font-semibold justify-center">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+          Email Us
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"></div>
+      <div class="absolute -top-24 -left-24 h-96 w-96 rounded-full blur-3xl opacity-30 bg-amber-500"></div>
+      <div class="absolute -bottom-24 -right-24 h-96 w-96 rounded-full blur-3xl opacity-30 bg-blue-500"></div>
+      <svg class="absolute inset-0 w-full h-full opacity-20" xmlns="http://www.w3.org/2000/svg">
+        <defs><pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="white"/></pattern></defs>
+        <rect width="100%" height="100%" fill="url(#dots)"></rect>
+      </svg>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-28 text-center text-white">
+      <span class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full bg-white/10 ring-1 ring-white/20 mb-6">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Gas Safe •
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> NICEIC
+      </span>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
+        CS Gas & Electric
+      </h1>
+      <p class="mt-4 text-lg sm:text-xl text-slate-200 max-w-3xl mx-auto">
+        Your trusted experts for safe, reliable, and efficient gas and electrical solutions.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-6 py-3 font-semibold text-slate-900 shadow hover:shadow-lg">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 3l2.5 5L20 10l-5.5 2L12 18l-2.5-6L4 10l5.5-2L12 3z"/></svg>
+          Get a Free Quote
+        </a>
+        <a href="#services" class="inline-flex items-center gap-2 rounded-xl bg-white/10 px-6 py-3 font-semibold ring-1 ring-white/20 hover:bg-white/15">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M10 10l10 10"/><path d="M14 4l6 6"/><path d="M2 12l6-6 4 4-6 6z"/></svg>
+          Our Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">Our Services</h2>
+        <p class="mt-3 text-slate-600">Specialising in all aspects of gas, heating, and electrical work for domestic and commercial clients. All work is fully certified and guaranteed.</p>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="group relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg">
+          <div class="inline-flex items-center justify-center h-12 w-12 rounded-xl bg-slate-900 text-white">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M8 14c0 3.314 2.239 6 5 6s5-2.686 5-6c0-3-2-6-5-9-3 3-5 6-5 9z"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">Gas & Heating Services</h3>
+          <p class="mt-2 text-slate-600 text-sm">Boiler installs, servicing, repairs, gas cookers, fires, and landlord safety certificates (CP12).</p>
+          <div class="mt-4"><a href="#contact" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 hover:underline">Enquire <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a></div>
+          <div class="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-transparent group-hover:ring-slate-900/10"></div>
+        </div>
+
+        <div class="group relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg">
+          <div class="inline-flex items-center justify-center h-12 w-12 rounded-xl bg-slate-900 text-white">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">Electrical Services (NICEIC)</h3>
+          <p class="mt-2 text-slate-600 text-sm">Full/partial rewires, consumer units, EICR reports, lighting, fault finding, and EV chargers.</p>
+          <div class="mt-4"><a href="#contact" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 hover:underline">Enquire <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a></div>
+          <div class="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-transparent group-hover:ring-slate-900/10"></div>
+        </div>
+
+        <div class="group relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg">
+          <div class="inline-flex items-center justify-center h-12 w-12 rounded-xl bg-slate-900 text-white">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 8V4m0 0H8m4 0h4m-4 4v10m0-10L8 12m4-4l4 4m-8 4h8"/><path d="M4 16h16"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">Boiler Upgrades</h3>
+          <p class="mt-2 text-slate-600 text-sm">Install a modern, A-rated energy-efficient boiler to reduce your bills and improve reliability.</p>
+          <div class="mt-4"><a href="#contact" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 hover:underline">Enquire <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a></div>
+          <div class="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-transparent group-hover:ring-slate-900/10"></div>
+        </div>
+        
+        <div class="group relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-lg">
+          <div class="inline-flex items-center justify-center h-12 w-12 rounded-xl bg-slate-900 text-white">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/><path d="M22 12h-2"/></svg>
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">24/7 Emergency Call-Outs</h3>
+          <p class="mt-2 text-slate-600 text-sm">Rapid response for gas leaks, boiler breakdowns, power outages, and urgent electrical faults.</p>
+          <div class="mt-4"><a href="#contact" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 hover:underline">Enquire <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a></div>
+          <div class="pointer-events-none absolute inset-0 rounded-2xl ring-1 ring-transparent group-hover:ring-slate-900/10"></div>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4 text-sm text-slate-600">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 ring-1 ring-amber-200"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Gas Safe Registered</span>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-900 ring-1 ring-blue-200"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> NICEIC Approved Contractor</span>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-900 ring-1 ring-slate-200"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Fully Insured & Guaranteed</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-20 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Recent Work</h2>
+          <p class="mt-3 text-slate-600">A snapshot of the quality and precision we deliver for our clients.</p>
+        </div>
+        <a href="#contact" class="inline-flex items-center gap-2 rounded-xl bg-slate-900 text-white px-4 py-2 font-semibold hover:shadow-lg">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+          Start Your Project
+        </a>
+      </div>
+
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <button class="project-tile group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100" data-title="Energy-Efficient Boiler Upgrade">
+          <img src="images/project-1.jpg" alt="A newly installed energy-efficient boiler" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4 text-left">
+            <p class="text-white font-semibold drop-shadow">Energy-Efficient Boiler Upgrade</p>
+          </div>
+        </button>
+        <button class="project-tile group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100" data-title="Full Rewire & Consumer Unit Upgrade">
+          <img src="images/project-2.jpg" alt="A new consumer unit after a full rewire" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4 text-left">
+            <p class="text-white font-semibold drop-shadow">Full Rewire & Consumer Unit Upgrade</p>
+          </div>
+        </button>
+        <button class="project-tile group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100" data-title="Smart Thermostat Installation">
+          <img src="images/project-3.jpg" alt="A smart thermostat mounted on a wall" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4 text-left">
+            <p class="text-white font-semibold drop-shadow">Smart Thermostat Installation</p>
+          </div>
+        </button>
+        <button class="project-tile group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100" data-title="Full Property EICR & Remedials">
+          <img src="images/project-4.jpg" alt="An electrician performing tests for an EICR" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4 text-left">
+            <p class="text-white font-semibold drop-shadow">Full Property EICR & Remedials</p>
+          </div>
+        </button>
+        <button class="project-tile group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100" data-title="Commercial LED Lighting Upgrade">
+          <img src="images/project-5.jpg" alt="Bright new LED lighting in a commercial space" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4 text-left">
+            <p class="text-white font-semibold drop-shadow">Commercial LED Lighting Upgrade</p>
+          </div>
+        </button>
+        <button class="project-tile group relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-slate-100" data-title="Gas Fire Installation & Servicing">
+          <img src="images/project-6.jpg" alt="A newly installed modern gas fireplace" class="w-full h-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-4 text-left">
+            <p class="text-white font-semibold drop-shadow">Gas Fire Installation & Servicing</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="accreditations" class="py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Professional Accreditations</h2>
+      <p class="mt-3 text-slate-600 max-w-3xl">We are fully accredited, ensuring all work meets the highest standards of safety and compliance. As <span class="font-semibold">Gas Safe registered</span> engineers and <span class="font-semibold">NICEIC approved contractors</span>, you can have complete peace of mind.</p>
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full ring-1 bg-amber-50 text-amber-900 ring-amber-200">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Gas Safe Registered
+          </div>
+          <p class="mt-3 text-slate-600 text-sm">Official registration for all UK gas work.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full ring-1 bg-blue-50 text-blue-900 ring-blue-200">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> NICEIC Approved
+          </div>
+          <p class="mt-3 text-slate-600 text-sm">Assessed as competent to the highest electrical standards.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full ring-1 bg-slate-50 text-slate-900 ring-slate-200">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Fully Insured
+          </div>
+          <p class="mt-3 text-slate-600 text-sm">Public liability insurance for your protection.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full ring-1 bg-emerald-50 text-emerald-900 ring-emerald-200">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg> Work Guaranteed
+          </div>
+          <p class="mt-3 text-slate-600 text-sm">All our workmanship and materials are guaranteed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-2">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Get a Free, No‑Obligation Quote</h2>
+          <p class="mt-3 text-slate-600">Have a project in mind? Contact us today for friendly advice and a free estimate. We're here to help.</p>
+
+          <div class="mt-6 flex flex-col space-y-3 text-slate-700">
+            <a href="tel:07884012152" class="inline-flex items-center gap-3 hover:underline w-fit"><svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.09 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.88.3 1.73.57 2.54a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.54-1.03a2 2 0 0 1 2.11-.45c.81.27 1.66.45 2.54.57A2 2 0 0 1 22 16.92z"/></svg> <span>07884012152</span></a>
+            <a href="mailto:AVI@CSGASELECTRIC.CO.UK" class="inline-flex items-center gap-3 hover:underline w-fit"><svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg> <span>AVI@CSGASELECTRIC.CO.UK</span></a>
+            <a href="https://wa.me/447884012152" target="_blank" class="inline-flex items-center gap-3 hover:underline w-fit">
+              <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.068-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+              </svg>
+              <span>Message on WhatsApp</span>
+            </a>
+            <p class="inline-flex items-start gap-3"><svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>Greater London & surrounding areas</span></p>
+            <p class="inline-flex items-start gap-3"><svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> <span>Mon–Fri 8:00–18:00 (24/7 emergency enquiries)</span></p>
+          </div>
+        </div>
+
+        <form id="enquiryForm" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-slate-700">Name</label>
+              <input name="name" required class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="Your name">
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700">Email</label>
+              <input type="email" name="email" required class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="you@example.com">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-sm font-medium text-slate-700">Phone</label>
+              <input type="tel" name="phone" class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="e.g. 07…">
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-sm font-medium text-slate-700">How can we help?</label>
+              <textarea name="message" rows="5" class="mt-1 w-full rounded-xl border-slate-300 focus:border-slate-900 focus:ring-slate-900" placeholder="e.g. Boiler service, EICR check, lighting installation..."></textarea>
+            </div>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <button type="submit" class="inline-flex items-center gap-2 rounded-xl bg-slate-900 text-white px-5 py-3 font-semibold hover:shadow-lg">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              Send Enquiry
+            </button>
+            <a href="mailto:AVI@CSGASELECTRIC.CO.UK" class="inline-flex items-center gap-2 rounded-xl bg-white text-slate-900 border border-slate-300 px-5 py-3 font-semibold">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>
+              Email Instead
+            </a>
+          </div>
+          <p class="mt-3 text-xs text-slate-500">By sending, you agree to be contacted about your enquiry. We never share your details.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section id="testimonials" class="py-20 bg-white">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">Real Reviews from Our Valued Clients</h2>
+      <p class="mt-3 text-slate-600">Our commitment to quality and safety is reflected in the feedback we receive. We're proud to be a 5-star rated service across multiple platforms.</p>
+      <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="https://g.page/r/CVVkiQ-rFO2rEBM/review" target="_blank" rel="noopener noreferrer" class="inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-xl bg-slate-900 text-white px-5 py-3 font-semibold hover:bg-slate-800 shadow-sm">
+          <svg class="w-5 h-5" xmlns="http://www.w.org/2000/svg" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"/><path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"/><path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.222,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"/><path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.574l6.19,5.238C39.902,35.619,44,29.936,44,24C44,22.659,43.862,21.35,43.611,20.083z"/></svg>
+          <span>Review on Google</span>
+        </a>
+        <a href="https://uk.trustpilot.com/evaluate/csgaselectric.co.uk" target="_blank" rel="noopener noreferrer" class="inline-flex w-full sm:w-auto items-center justify-center gap-3 rounded-xl bg-white text-slate-900 px-5 py-3 font-semibold border border-slate-300 hover:bg-slate-50 shadow-sm">
+          <svg class="w-5 h-5" fill="#00B67A" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <span>Review on Trustpilot</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroller-container mt-12">
+    <div class="scroller-track flex gap-6">
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/olivia/44/44?grayscale" alt="Profile picture of Olivia Hayes">
+          <div>
+            <p class="font-semibold text-slate-900">Olivia Hayes</p>
+            <p class="text-xs text-slate-500">Verified on Google</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#1976D2" d="M44,24c0,11.045-8.955,20-20,20S4,35.045,4,24S12.955,4,24,4S44,12.955,44,24z"/><path fill="#fff" d="M22.463,31.037c-0.396,0.281-0.877,0.422-1.358,0.422c-0.625,0-1.25-0.245-1.729-0.724 l-5.833-5.833c-0.958-0.958-0.958-2.51,0-3.468s2.51-0.958,3.468,0l4.104,4.104l9.366-9.366c0.958-0.958,2.51-0.958,3.468,0 s0.958,2.51,0,3.468L22.463,31.037z"/></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Fantastic service. They installed a new consumer unit for us. The work was incredibly neat and they left the place spotless. Very professional and highly recommended.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/liam/44/44?grayscale" alt="Profile picture of Liam Patel">
+          <div>
+            <p class="font-semibold text-slate-900">Liam Patel</p>
+            <p class="text-xs text-slate-500">Verified on Trustpilot</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" fill="#00B67A" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.001 2.502c-5.247 0-9.5 4.253-9.5 9.5s4.253 9.5 9.5 9.5 9.5-4.253 9.5-9.5-4.253-9.5-9.5-9.5zm4.612 12.334l-3.328-1.75-3.328 1.75c-.41.215-.9-.14-.785-.595l.635-3.707-2.695-2.626c-.322-.314-.149-.88.308-.95l3.72-.54 1.663-3.37c.207-.42.88-.42 1.087 0l1.663 3.37 3.72.54c.456.07.63.636.308.95l-2.695 2.626.635 3.707c.115.455-.375.81-.785.595z" clip-rule="evenodd"></path></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Called for an emergency boiler repair on a bank holiday. They were here within an hour and fixed the issue quickly. Absolutely saved us. Can't thank them enough.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/charlotte/44/44?grayscale" alt="Profile picture of Charlotte Davies">
+          <div>
+            <p class="font-semibold text-slate-900">Charlotte Davies</p>
+            <p class="text-xs text-slate-500">Verified on Google</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#1976D2" d="M44,24c0,11.045-8.955,20-20,20S4,35.045,4,24S12.955,4,24,4S44,12.955,44,24z"/><path fill="#fff" d="M22.463,31.037c-0.396,0.281-0.877,0.422-1.358,0.422c-0.625,0-1.25-0.245-1.729-0.724 l-5.833-5.833c-0.958-0.958-0.958-2.51,0-3.468s2.51-0.958,3.468,0l4.104,4.104l9.366-9.366c0.958-0.958,2.51-0.958,3.468,0 s0.958,2.51,0,3.468L22.463,31.037z"/></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Needed an EICR for a property sale. They were very accommodating on timings and provided a thorough report. Excellent communication throughout.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/noah/44/44?grayscale" alt="Profile picture of Noah Evans">
+          <div>
+            <p class="font-semibold text-slate-900">Noah Evans</p>
+            <p class="text-xs text-slate-500">Verified on Trustpilot</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" fill="#00B67A" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.001 2.502c-5.247 0-9.5 4.253-9.5 9.5s4.253 9.5 9.5 9.5 9.5-4.253 9.5-9.5-4.253-9.5-9.5-9.5zm4.612 12.334l-3.328-1.75-3.328 1.75c-.41.215-.9-.14-.785-.595l.635-3.707-2.695-2.626c-.322-.314-.149-.88.308-.95l3.72-.54 1.663-3.37c.207-.42.88-.42 1.087 0l1.663 3.37 3.72.54c.456.07.63.636.308.95l-2.695 2.626.635 3.707c.115.455-.375.81-.785.595z" clip-rule="evenodd"></path></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Great work installing our new EV charger. Tidy, professional, and took the time to show us how it all works. Would definitely use them again for any electrical work.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/isla/44/44?grayscale" alt="Profile picture of Isla Thompson">
+          <div>
+            <p class="font-semibold text-slate-900">Isla Thompson</p>
+            <p class="text-xs text-slate-500">Verified on Google</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#1976D2" d="M44,24c0,11.045-8.955,20-20,20S4,35.045,4,24S12.955,4,24,4S44,12.955,44,24z"/><path fill="#fff" d="M22.463,31.037c-0.396,0.281-0.877,0.422-1.358,0.422c-0.625,0-1.25-0.245-1.729-0.724 l-5.833-5.833c-0.958-0.958-0.958-2.51,0-3.468s2.51-0.958,3.468,0l4.104,4.104l9.366-9.366c0.958-0.958,2.51-0.958,3.468,0 s0.958,2.51,0,3.468L22.463,31.037z"/></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Always use CS for my annual boiler service. Punctual, polite, and always does a thorough job. A company you can rely on.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/george/44/44?grayscale" alt="Profile picture of George Wright">
+          <div>
+            <p class="font-semibold text-slate-900">George Wright</p>
+            <p class="text-xs text-slate-500">Verified on Trustpilot</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" fill="#00B67A" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.001 2.502c-5.247 0-9.5 4.253-9.5 9.5s4.253 9.5 9.5 9.5 9.5-4.253 9.5-9.5-4.253-9.5-9.5-9.5zm4.612 12.334l-3.328-1.75-3.328 1.75c-.41.215-.9-.14-.785-.595l.635-3.707-2.695-2.626c-.322-.314-.149-.88.308-.95l3.72-.54 1.663-3.37c.207-.42.88-.42 1.087 0l1.663 3.37 3.72.54c.456.07.63.636.308.95l-2.695 2.626.635 3.707c.115.455-.375.81-.785.595z" clip-rule="evenodd"></path></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">We use CS Gas & Electric for all our portfolio's CP12 Gas Safety Certificates. They are efficient, reliable, and great with our tenants. Highly recommended service for landlords.</p>
+      </div>
+
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/olivia/44/44?grayscale" alt="Profile picture of Olivia Hayes">
+          <div>
+            <p class="font-semibold text-slate-900">Olivia Hayes</p>
+            <p class="text-xs text-slate-500">Verified on Google</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#1976D2" d="M44,24c0,11.045-8.955,20-20,20S4,35.045,4,24S12.955,4,24,4S44,12.955,44,24z"/><path fill="#fff" d="M22.463,31.037c-0.396,0.281-0.877,0.422-1.358,0.422c-0.625,0-1.25-0.245-1.729-0.724 l-5.833-5.833c-0.958-0.958-0.958-2.51,0-3.468s2.51-0.958,3.468,0l4.104,4.104l9.366-9.366c0.958-0.958,2.51-0.958,3.468,0 s0.958,2.51,0,3.468L22.463,31.037z"/></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Fantastic service. They installed a new consumer unit for us. The work was incredibly neat and they left the place spotless. Very professional and highly recommended.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/liam/44/44?grayscale" alt="Profile picture of Liam Patel">
+          <div>
+            <p class="font-semibold text-slate-900">Liam Patel</p>
+            <p class="text-xs text-slate-500">Verified on Trustpilot</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" fill="#00B67A" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.001 2.502c-5.247 0-9.5 4.253-9.5 9.5s4.253 9.5 9.5 9.5 9.5-4.253 9.5-9.5-4.253-9.5-9.5-9.5zm4.612 12.334l-3.328-1.75-3.328 1.75c-.41.215-.9-.14-.785-.595l.635-3.707-2.695-2.626c-.322-.314-.149-.88.308-.95l3.72-.54 1.663-3.37c.207-.42.88-.42 1.087 0l1.663 3.37 3.72.54c.456.07.63.636.308.95l-2.695 2.626.635 3.707c.115.455-.375.81-.785.595z" clip-rule="evenodd"></path></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Called for an emergency boiler repair on a bank holiday. They were here within an hour and fixed the issue quickly. Absolutely saved us. Can't thank them enough.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/charlotte/44/44?grayscale" alt="Profile picture of Charlotte Davies">
+          <div>
+            <p class="font-semibold text-slate-900">Charlotte Davies</p>
+            <p class="text-xs text-slate-500">Verified on Google</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#1976D2" d="M44,24c0,11.045-8.955,20-20,20S4,35.045,4,24S12.955,4,24,4S44,12.955,44,24z"/><path fill="#fff" d="M22.463,31.037c-0.396,0.281-0.877,0.422-1.358,0.422c-0.625,0-1.25-0.245-1.729-0.724 l-5.833-5.833c-0.958-0.958-0.958-2.51,0-3.468s2.51-0.958,3.468,0l4.104,4.104l9.366-9.366c0.958-0.958,2.51-0.958,3.468,0 s0.958,2.51,0,3.468L22.463,31.037z"/></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Needed an EICR for a property sale. They were very accommodating on timings and provided a thorough report. Excellent communication throughout.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/noah/44/44?grayscale" alt="Profile picture of Noah Evans">
+          <div>
+            <p class="font-semibold text-slate-900">Noah Evans</p>
+            <p class="text-xs text-slate-500">Verified on Trustpilot</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" fill="#00B67A" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.001 2.502c-5.247 0-9.5 4.253-9.5 9.5s4.253 9.5 9.5 9.5 9.5-4.253 9.5-9.5-4.253-9.5-9.5-9.5zm4.612 12.334l-3.328-1.75-3.328 1.75c-.41.215-.9-.14-.785-.595l.635-3.707-2.695-2.626c-.322-.314-.149-.88.308-.95l3.72-.54 1.663-3.37c.207-.42.88-.42 1.087 0l1.663 3.37 3.72.54c.456.07.63.636.308.95l-2.695 2.626.635 3.707c.115.455-.375.81-.785.595z" clip-rule="evenodd"></path></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Great work installing our new EV charger. Tidy, professional, and took the time to show us how it all works. Would definitely use them again for any electrical work.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/isla/44/44?grayscale" alt="Profile picture of Isla Thompson">
+          <div>
+            <p class="font-semibold text-slate-900">Isla Thompson</p>
+            <p class="text-xs text-slate-500">Verified on Google</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path fill="#1976D2" d="M44,24c0,11.045-8.955,20-20,20S4,35.045,4,24S12.955,4,24,4S44,12.955,44,24z"/><path fill="#fff" d="M22.463,31.037c-0.396,0.281-0.877,0.422-1.358,0.422c-0.625,0-1.25-0.245-1.729-0.724 l-5.833-5.833c-0.958-0.958-0.958-2.51,0-3.468s2.51-0.958,3.468,0l4.104,4.104l9.366-9.366c0.958-0.958,2.51-0.958,3.468,0 s0.958,2.51,0,3.468L22.463,31.037z"/></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">Always use CS for my annual boiler service. Punctual, polite, and always does a thorough job. A company you can rely on.</p>
+      </div>
+      <div class="w-[350px] flex-shrink-0 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm">
+        <div class="flex items-center gap-3">
+          <img class="w-11 h-11 rounded-full object-cover" src="https://picsum.photos/seed/george/44/44?grayscale" alt="Profile picture of George Wright">
+          <div>
+            <p class="font-semibold text-slate-900">George Wright</p>
+            <p class="text-xs text-slate-500">Verified on Trustpilot</p>
+          </div>
+          <svg class="ml-auto w-7 h-7" fill="#00B67A" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.001 2.502c-5.247 0-9.5 4.253-9.5 9.5s4.253 9.5 9.5 9.5 9.5-4.253 9.5-9.5-4.253-9.5-9.5-9.5zm4.612 12.334l-3.328-1.75-3.328 1.75c-.41.215-.9-.14-.785-.595l.635-3.707-2.695-2.626c-.322-.314-.149-.88.308-.95l3.72-.54 1.663-3.37c.207-.42.88-.42 1.087 0l1.663 3.37 3.72.54c.456.07.63.636.308.95l-2.695 2.626.635 3.707c.115.455-.375.81-.785.595z" clip-rule="evenodd"></path></svg>
+        </div>
+        <div class="flex items-center gap-1 mt-3">
+          <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg><svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+        </div>
+        <p class="text-sm text-slate-700 mt-3">We use CS Gas & Electric for all our portfolio's CP12 Gas Safety Certificates. They are efficient, reliable, and great with our tenants. Highly recommended service for landlords.</p>
+      </div>
+
+      </div>
+  </div>
+</section>
+
+  <footer class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8" aria-hidden>
+            <svg viewBox="0 0 64 64" class="w-full h-full">
+              <defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+              <rect width="64" height="64" rx="14" fill="url(#lg2)"></rect>
+              <path d="M18 46c3 5 10 8 18 8 10 0 18-6 18-13 0-7-6-11-14-12-6-1-10-3-10-6 0-3 3-6 10-6 4 0 8 1 11 3" stroke="#f59e0b" stroke-width="4" fill="none" stroke-linecap="round"></path>
+              <text x="32" y="32" text-anchor="middle" font-family="Verdana, Arial" font-size="20" fill="#e5e7eb" font-weight="700">CS</text>
+              <text x="32" y="48" text-anchor="middle" font-family="Verdana, Arial" font-size="7" fill="#cbd5e1" font-weight="500" letter-spacing="0.5">GAS &amp; ELECTRIC</text>
+            </svg>
+          </div>
+          <div>
+            <p class="font-semibold">CS Gas & Electric</p>
+            <p class="text-sm text-slate-600">Safe, Certified, and Reliable Experts.</p>
+          </div>
+        </div>
+
+        <div class="text-sm text-slate-600 flex flex-wrap items-center gap-4">
+          <a href="#accreditations" class="hover:underline">Accreditations</a>
+          <a href="#services" class="hover:underline">Services</a>
+          <a href="#contact" class="hover:underline">Contact</a>
+          <span>© <span id="year"></span> CS Gas & Electric</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60">
+    <div class="max-w-3xl w-full bg-white rounded-2xl overflow-hidden">
+      <div class="aspect-[4/3] bg-slate-100" id="lightboxContent"></div>
+      <div class="p-4 flex items-center justify-between">
+        <p class="font-semibold" id="lightboxTitle">Project</p>
+        <button id="lightboxClose" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl hover:bg-slate-100">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/447884012152" target="_blank" class="fixed bottom-20 right-5 z-40 inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#25D366] text-white shadow-lg hover:shadow-xl hover:bg-[#128C7E] transition-all" aria-label="Chat on WhatsApp">
+    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.068-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+    </svg>
+  </a>
+
+  <a href="#home" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-slate-900 text-white px-4 py-3 shadow-lg hover:shadow-xl">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5,12 12,5 19,12"/></svg>
+    Top
+  </a>
+
+  <script>
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const toggle = document.getElementById('mobileToggle');
+    const menu = document.getElementById('mobileMenu');
+    toggle.addEventListener('click', () => menu.classList.toggle('hidden'));
+    menu.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+
+    // Active nav highlight with IntersectionObserver
+    const navLinks = Array.from(document.querySelectorAll('#nav a'));
+    const sections = ['home','services','projects','accreditations','contact'].map(id => document.getElementById(id));
+    const opts = { root: null, rootMargin: '0px', threshold: 0.6 };
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const id = entry.target.id;
+        const link = navLinks.find(a => a.getAttribute('href') === '#' + id);
+        if (!link) return;
+        if (entry.isIntersecting) {
+          navLinks.forEach(l => l.classList.remove('nav-active'));
+          link.classList.add('nav-active');
+        }
+      });
+    }, opts);
+    sections.forEach(s => s && io.observe(s));
+
+    // Lightbox for projects
+    const lightbox = document.getElementById('lightbox');
+    const lightboxContent = document.getElementById('lightboxContent');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    document.querySelectorAll('.project-tile').forEach(tile => {
+      tile.addEventListener('click', () => {
+        const img = tile.querySelector('img');
+        if (img) {
+          const clone = img.cloneNode(true);
+          clone.className = 'w-full h-full object-contain';
+          lightboxContent.innerHTML = '';
+          lightboxContent.appendChild(clone);
+          lightboxTitle.textContent = tile.dataset.title || 'Project';
+          lightbox.classList.remove('hidden');
+          lightbox.classList.add('flex');
+        }
+      });
+    });
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      }
+    });
+    lightboxClose.addEventListener('click', () => {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    });
+
+    // Contact form -> mailto
+    document.getElementById('enquiryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(e.currentTarget);
+      const name = data.get('name') || 'website';
+      const email = data.get('email') || '';
+      const phone = data.get('phone') || '';
+      const message = data.get('message') || '';
+      const subject = encodeURIComponent(`New enquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}`);
+      window.location.href = `mailto:AVI@CSGASELECTRIC.CO.UK?subject=${subject}&body=${body}`;
+    });
+  </script>
+  
+</body>
+</html>
